@@ -29,7 +29,7 @@ bootstrap script (PHPUnit 10+) or a copy of the configuration (PHPUnit 9), so
 `phpunit.xml` stays unchanged. It works with PHPUnit 9 to 13, paratest,
 `php artisan test --parallel`, Pest, and Symfony's phpunit-bridge.
 
-`pebble run` prints one line before the tests (for example `Pebble v0.14.3 by OtterWise:
+`pebble run` prints one line before the tests (for example `Pebble v0.15.0 by OtterWise:
 line coverage`) and one line for each report it writes. Warnings always
 print. `pebble run --verbose`, or `PEBBLE_VERBOSE=1` in the step's `env`, also
 prints what it detected and changed: the coverage lists from the
@@ -85,7 +85,7 @@ twice what branches cost; on an application suite the two are alike.
 
 ## Prebuilt assets
 
-Each release of this repository carries `pebble.so` for PHP 8.1 to 8.5 (NTS,
+Each release of this repository carries `pebble.so` for PHP 8.1 to 8.6 (NTS,
 Linux x86_64 and macOS arm64), the `pebble` binary for those platforms, and the
 PHP glue, all without fork mode. The extension source is not published, so a PHP build without a
 prebuilt asset (ZTS, debug, Linux arm64) fails with a message that
