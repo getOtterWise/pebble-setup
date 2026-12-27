@@ -29,7 +29,7 @@ bootstrap script (PHPUnit 10+) or a copy of the configuration (PHPUnit 9), so
 `phpunit.xml` stays unchanged. It works with PHPUnit 9 to 13, paratest,
 `php artisan test --parallel`, Pest, and Symfony's phpunit-bridge.
 
-`pebble run` prints one line before the tests (for example `Pebble v0.15.1 by OtterWise:
+`pebble run` prints one line before the tests (for example `Pebble v0.16.0 by OtterWise:
 line coverage`) and one line for each report it writes. Warnings always
 print. `pebble run --verbose`, or `PEBBLE_VERBOSE=1` in the step's `env`, also
 prints what it detected and changed: the coverage lists from the
@@ -137,7 +137,7 @@ job the account its `services:` block had (`user: root` and no `password`
 for `MYSQL_ALLOW_EMPTY_PASSWORD`), and `ports: mysql=33306` the port it
 mapped. `services` also takes `valkey`, `memcached` and `meilisearch`. A colon picks
 a version: `mysql:8.4` (the default), `8.0`, `9`, `26` and `5.7` (amd64);
-`mariadb:12.3` (the default), `11.8`, `11.4` and `10.11`; `postgres:16` (the
+`mariadb:12.3` (the default), `11.8`, `11.4` and `10.11`; `postgres:18` (the
 default) and `14` to `19`. MySQL and MariaDB share the socket, so a job runs
 one of them.
 
